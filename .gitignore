@@ -9,6 +9,9 @@ dist/
 .env
 .env.*
 
+# Excel reales de cliente usados como fixtures de prueba — solo locales, nunca al repo
+packages/core/src/excel/__fixtures__/*.xlsx
+
 # Playwright
 /test-results/
 /playwright-report/
