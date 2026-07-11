@@ -1,0 +1,6 @@
+{
+  "name": "@translc/desktop",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Envoltura Escritorio (Electron + electron-builder). Propuesta 2: sin hosting. Se implementa en la Etapa escritorio."
+}

@@ -1,0 +1,6 @@
+{
+  "name": "@translc/web",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Envoltura Web (Fastify + VPS). Propuesta 1: hosting. Se implementa en la Etapa web."
+}
